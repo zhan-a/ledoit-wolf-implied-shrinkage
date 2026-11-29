@@ -1,0 +1,256 @@
+{
+ "archives": {
+  "industries": {
+   "old_sha256": "b197eab1059757f3cfa2b92fd520197372237104d3d46a3000c8061e5066a302",
+   "new_sha256": "16b3f20bf5bd1db8f5cd7a1b29f5cab1350eb0d5106c5309f77a6629590b1c0e",
+   "bytes_identical": false,
+   "old_first_line": "This file was created using the 202607 CRSP database.",
+   "new_first_line": "This file was created using the 202608 CRSP database.",
+   "old_span": [
+    "1926-07",
+    "2026-07"
+   ],
+   "new_span": [
+    "1926-07",
+    "2026-08"
+   ],
+   "columns_identical": true,
+   "common_months": 1201,
+   "months_added": [
+    "2026-08"
+   ],
+   "months_removed": [],
+   "cells_compared": 58849,
+   "cells_changed": 113,
+   "missing_pattern_changes": 0,
+   "max_abs_diff": 0.07019999999999998,
+   "worst_cell": {
+    "month": "2026-07",
+    "column": "PerSv",
+    "old": 0.0318,
+    "new": 0.102
+   }
+  },
+  "size_bm": {
+   "old_sha256": "28f1530cc4073b62c4818de1a1c1f1d8d870947929777514c93e9176e6daea0e",
+   "new_sha256": "c6309bb65b80f0bd232e3214ebb45595a7021fcbc40ccf4968e5cbd73e116b9e",
+   "bytes_identical": false,
+   "old_first_line": "This file was created using the 202607 CRSP database.",
+   "new_first_line": "This file was created using the 202608 CRSP database.",
+   "old_span": [
+    "1926-07",
+    "2026-07"
+   ],
+   "new_span": [
+    "1926-07",
+    "2026-08"
+   ],
+   "columns_identical": true,
+   "common_months": 1201,
+   "months_added": [
+    "2026-08"
+   ],
+   "months_removed": [],
+   "cells_compared": 120100,
+   "cells_changed": 89,
+   "missing_pattern_changes": 0,
+   "max_abs_diff": 0.023395999999999997,
+   "worst_cell": {
+    "month": "2026-07",
+    "column": "ME6 BM7",
+    "old": -0.047996,
+    "new": -0.0246
+   }
+  },
+  "factors": {
+   "old_sha256": "b840dba55d319f4818fc7300e65c52eff5f64870c8d495fa58ff5d4cd749f5eb",
+   "new_sha256": "593f4fbef03181bc0b22ff6292f217689dd1fb79355049ca905d95b262040a66",
+   "bytes_identical": false,
+   "old_first_line": "This file was created using the 202607 CRSP database.",
+   "new_first_line": "This file was created using the 202608 CRSP database.",
+   "old_span": [
+    "1926-07",
+    "2026-07"
+   ],
+   "new_span": [
+    "1926-07",
+    "2026-08"
+   ],
+   "columns_identical": true,
+   "common_months": 1201,
+   "months_added": [
+    "2026-08"
+   ],
+   "months_removed": [],
+   "cells_compared": 4804,
+   "cells_changed": 2,
+   "missing_pattern_changes": 0,
+   "max_abs_diff": 0.00040000000000000105,
+   "worst_cell": {
+    "month": "2026-07",
+    "column": "SMB",
+    "old": -0.0196,
+    "new": -0.0192
+   }
+  }
+ },
+ "derived": {
+  "regimes.csv": {
+   "rows_old": 1201,
+   "rows_new": 1202,
+   "rows_common": 1201,
+   "rows_added": 1,
+   "rows_removed": 0,
+   "max_abs_diff_by_column": {
+    "s_short": 0.0,
+    "s_long": 0.0
+   },
+   "max_abs_diff": 0.0,
+   "non_float_cells_unequal": {}
+  },
+  "backtest_per_date.csv": {
+   "rows_old": 10170,
+   "rows_new": 10188,
+   "rows_common": 10170,
+   "rows_added": 18,
+   "rows_removed": 0,
+   "max_abs_diff_by_column": {
+    "return_net": 0.0043819124173268345,
+    "return_excess": 0.0043819124173268345,
+    "turnover": 0.002785342936167279,
+    "intensity": 1.2372210266620165e-05,
+    "lambda_min": 1.0173268012158838e-07,
+    "lambda_max": 5.577528536221399e-06,
+    "condition_number": 2.1181981881552474,
+    "non_degeneracy": 1.640604167724765e-07,
+    "nu": 3.079294862205848e-07,
+    "w_max": 0.0006760726535907091,
+    "w_min": 0.0011090755909893835,
+    "gross_leverage": 0.009801052460906234,
+    "short_weight": 0.004900526230453117
+   },
+   "max_abs_diff": 2.1181981881552474,
+   "non_float_cells_unequal": {
+    "window_sha256": 1296,
+    "n_nonzero": 1
+   }
+  },
+  "backtest_metrics.csv": {
+   "rows_old": 18,
+   "rows_new": 18,
+   "rows_common": 18,
+   "rows_added": 0,
+   "rows_removed": 0,
+   "max_abs_diff_by_column": {
+    "sd_ann_excess": 0.00013804582319734693,
+    "sd_ann_net": 0.000138331019402832,
+    "sharpe_ann": 0.007816805912706948,
+    "turnover_mean": 0.00024856368360287595,
+    "gross_leverage_mean": 0.0003578535353740975,
+    "gross_leverage_max": 0.0017384264153221807,
+    "condition_number_median": 1.6193906038070054,
+    "intensity_mean": 2.755780232427396e-05,
+    "w_max_mean": 0.00030478235380854146
+   },
+   "max_abs_diff": 1.6193906038070054,
+   "non_float_cells_unequal": {
+    "n_months": 18
+   }
+  },
+  "backtest_regime_metrics.csv": {
+   "rows_old": 90,
+   "rows_new": 90,
+   "rows_common": 90,
+   "rows_added": 0,
+   "rows_removed": 0,
+   "max_abs_diff_by_column": {
+    "mean_excess_monthly": 8.874086903105753e-05,
+    "se_mean_excess_monthly": 5.564809256432268e-06,
+    "sd_ann_excess": 0.00013804582319734693,
+    "sharpe_ann": 0.009122041179581597,
+    "turnover_mean": 0.00027577200898293297
+   },
+   "max_abs_diff": 0.009122041179581597,
+   "non_float_cells_unequal": {
+    "n_months": 36
+   }
+  },
+  "backtest_comparison.csv": {
+   "rows_old": 9,
+   "rows_new": 9,
+   "rows_common": 9,
+   "rows_added": 0,
+   "rows_removed": 0,
+   "max_abs_diff_by_column": {
+    "condition_number_median_centred": 1.6193906038070054,
+    "condition_number_median_uncentred": 1.39803672892549,
+    "gross_leverage_max_centred": 2.220446049250313e-16,
+    "gross_leverage_max_uncentred": 0.0017384264153221807,
+    "gross_leverage_mean_centred": 0.0003578535353740975,
+    "gross_leverage_mean_uncentred": 0.0003372968351875727,
+    "intensity_mean_centred": 2.755780232427396e-05,
+    "intensity_mean_uncentred": 1.908042781666175e-05,
+    "sd_ann_excess_centred": 0.00013804582319734693,
+    "sd_ann_excess_uncentred": 0.00013804582319734693,
+    "sd_ann_net_centred": 0.000138331019402832,
+    "sd_ann_net_uncentred": 0.000138331019402832,
+    "sharpe_ann_centred": 0.007816805912706948,
+    "sharpe_ann_uncentred": 0.007490304743958731,
+    "turnover_mean_centred": 0.0001800036591878551,
+    "turnover_mean_uncentred": 0.00024856368360287595,
+    "sd_ann_excess_diff": 1.787206721917678e-05,
+    "sd_ann_net_diff": 1.7514204404989187e-05,
+    "sharpe_ann_diff": 0.00032650116874821666,
+    "turnover_mean_diff": 6.856002441502085e-05,
+    "gross_leverage_mean_diff": 9.89585973130147e-05,
+    "gross_leverage_max_diff": 0.0017384264153221807,
+    "condition_number_median_diff": 1.1698711578927714,
+    "intensity_mean_diff": 9.65588190149358e-06
+   },
+   "max_abs_diff": 1.6193906038070054,
+   "non_float_cells_unequal": {}
+  },
+  "extension_per_date.csv": {
+   "rows_old": 9040,
+   "rows_new": 9056,
+   "rows_common": 9040,
+   "rows_added": 16,
+   "rows_removed": 0,
+   "max_abs_diff_by_column": {
+    "explicit_intensity": 1.2372210266620165e-05,
+    "rho_input": 1.2372210266620165e-05,
+    "rho_constraint": 6.226982979440354e-05,
+    "rho_total": 5.8619512871782575e-05,
+    "rho_marginal": 8.178308384029082e-05,
+    "residual_input": 1.5189379174107565e-05,
+    "residual_total": 3.132467010624751e-05,
+    "cos_theta": 7.051225824726559e-05,
+    "d2": 2.9691814510323863e-08
+   },
+   "max_abs_diff": 8.178308384029082e-05,
+   "non_float_cells_unequal": {
+    "window_sha256": 1152
+   }
+  },
+  "extension_summary.csv": {
+   "rows_old": 16,
+   "rows_new": 16,
+   "rows_common": 16,
+   "rows_added": 0,
+   "rows_removed": 0,
+   "max_abs_diff_by_column": {
+    "rho_constraint_median": 0.0001876949266835376,
+    "rho_constraint_q1": 0.00020870538551415185,
+    "rho_constraint_q3": 0.0006187435350672454,
+    "rho_input_median": 6.686273927475339e-05,
+    "rho_total_median": 0.00032997092091335833,
+    "residual_total_median": 0.0004368096067707272,
+    "n_active_median": 0.0
+   },
+   "max_abs_diff": 0.0006187435350672454,
+   "non_float_cells_unequal": {
+    "n_months": 16
+   }
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "constraints": [
+    "unconstrained",
+    "long_only"
+  ],
+  "estimators": [
+    "sample",
+    "lw_identity",
+    "lw_const_corr",
+    "oas"
+  ],
+  "first_evaluation_month": "1979-07",
+  "key_tuple": [
+    "universe",
+    "variant",
+    "estimator",
+    "constraint",
+    "date"
+  ],
+  "label": "INFRASTRUCTURE: a free-data analogue of the published portfolio backtests, on portfolio-level academic data with no transaction costs.",
+  "last_evaluation_month": "2026-07",
+  "n_months": 565,
+  "n_skipped": 0,
+  "p_min": 3,
+  "platform": {
+    "machine": "arm64",
+    "numpy": "2.5.1",
+    "python": "3.13.5",
+    "system": "Darwin"
+  },
+  "reference_row": "equal_weight",
+  "universe": "49_industries",
+  "variant": "both",
+  "variants": [
+    "centred",
+    "uncentred"
+  ],
+  "vintage_sha256": {
+    "factors": "b840dba55d319f4818fc7300e65c52eff5f64870c8d495fa58ff5d4cd749f5eb",
+    "industries": "b197eab1059757f3cfa2b92fd520197372237104d3d46a3000c8061e5066a302",
+    "size_bm": "28f1530cc4073b62c4818de1a1c1f1d8d870947929777514c93e9176e6daea0e"
+  },
+  "window": 120,
+  "window_start_month": "1969-07"
+}

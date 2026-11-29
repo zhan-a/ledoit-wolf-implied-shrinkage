@@ -1,0 +1,24 @@
+{
+  "c5": -0.0794,
+  "first_labelled_month": "1936-07",
+  "last_labelled_month": "2026-07",
+  "min_months_for_comparison": 24,
+  "n_ref": 1201,
+  "note": "masks are functions of the market series alone, never of any backtest output",
+  "r1_sensitivities": [
+    1.25,
+    2.0
+  ],
+  "rules": {
+    "calm": "labelled months that are in none of the stress masks",
+    "r1_high_vol": "trailing 12-month sd >= 1.5 x trailing 120-month sd, ddof=1, both ending at t-1",
+    "r2a_severe": "market excess return at t <= -0.1",
+    "r2b_tail": "market excess return at t <= the floor(0.05 x n)-th smallest month of the whole archived series, ties by <=",
+    "r3_nber": "DECLINED, recorded as future work; needs a fourth vintage file"
+  },
+  "vintage_sha256": {
+    "factors": "b840dba55d319f4818fc7300e65c52eff5f64870c8d495fa58ff5d4cd749f5eb",
+    "industries": "b197eab1059757f3cfa2b92fd520197372237104d3d46a3000c8061e5066a302",
+    "size_bm": "28f1530cc4073b62c4818de1a1c1f1d8d870947929777514c93e9176e6daea0e"
+  }
+}

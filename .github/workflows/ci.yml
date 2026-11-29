@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install the pinned environment
+        run: |
+          pip install -r requirements-lock.txt
+          pip install -e . --no-deps
+      - name: Test
+        run: pytest -q
+      - name: No figure plots a literal
+        run: python tools/check_plotting.py src experiments tools figures
+      - name: No centring outside the engine (T7.3)
+        run: python tools/check_centring.py src/covest
+      - name: No test ranks a metric (T7.10)
+        run: python tools/check_no_ranking.py tests
+      - name: No invisible characters
+        run: python tools/check_chars.py

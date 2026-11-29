@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "covest"
+version = "0.1.0"
+description = "Ledoit-Wolf (2004, JMVA) covariance-shrinkage reproduction + Jagannathan-Ma constraint-implied-shrinkage extension"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "scikit-learn",
+    "cvxpy",
+    "osqp",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+# tests/reference holds third-party code; tests/reference/NOTICE.md records exactly how it
+# differs from the upstream file, and a --fix pass there would add changes it does not record
+extend-exclude = ["tests/reference"]
